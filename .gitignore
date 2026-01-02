@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+data/raw/*.csv
+data/raw/*.zip
+
